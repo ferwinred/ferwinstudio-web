@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.png">
+<title>Política de privacidad — BlockTrail</title>
+<style>
+  :root {
+    --bg: #f3faee;
+    --card: #ffffff;
+    --ink: #1f3d2b;
+    --muted: #5d7a68;
+    --brand: #2f6b43;
+    --line: #dceadf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #10180f; --card: #18231a; --ink: #e8f3e9;
+      --muted: #9cb3a3; --brand: #7fc394; --line: #2a3a2d;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #10180f; --card: #18231a; --ink: #e8f3e9;
+    --muted: #9cb3a3; --brand: #7fc394; --line: #2a3a2d;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 24px 16px 64px;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+
+  header { margin: 24px 0 32px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 8px; color: var(--brand); }
+  .sub { color: var(--muted); margin: 0; }
+
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin: 0 0 16px;
+  }
+  section:target { outline: 2px solid var(--brand); outline-offset: 3px; }
+  h2 { font-size: 1.15rem; margin: 0 0 12px; color: var(--brand); }
+  h3 { font-size: 1rem; margin: 20px 0 6px; }
+  p, li { margin: 0 0 10px; }
+  ul, ol { padding-left: 20px; margin: 0 0 12px; }
+
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 4px; font-size: 0.93rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+
+  .lang-switch { display: flex; gap: 8px; margin-bottom: 20px; }
+  .lang-switch a {
+    color: var(--brand); text-decoration: none; border: 1px solid var(--line);
+    border-radius: 999px; padding: 6px 14px; font-size: 0.9rem;
+  }
+  a { color: var(--brand); }
+  .note { color: var(--muted); font-size: 0.9rem; }
+  footer { color: var(--muted); font-size: 0.88rem; text-align: center; margin-top: 28px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+
+<div class="lang-switch">
+  <a href="#" onclick="show('es');return false">Español</a>
+  <a href="#" onclick="show('en');return false">English</a>
+</div>
+
+<!-- ============================ ESPAÑOL ============================ -->
+<div id="es">
+<header>
+  <h1>Política de tratamiento de datos personales</h1>
+  <p class="sub">BlockTrail · Versión 6 · Vigente desde el 14 de noviembre de 2026</p>
+</header>
+
+<section>
+  <h2>Resumen</h2>
+  <p>BlockTrail es un juego de rompecabezas. No pedimos tu nombre, tu correo
+     ni tu teléfono, y no hay registro para jugar. Puedes jugarlo entero sin
+     crear ninguna cuenta.</p>
+  <p>Recogemos dos cosas: datos de uso del juego, para saber qué niveles son
+     demasiado difíciles, y los datos que necesitan los anuncios. Si decides
+     iniciar sesión, guardamos tu progreso para que lo tengas en otro
+     dispositivo.</p>
+  <p>Puedes borrar todo —lo del dispositivo, lo de la nube y la cuenta misma—
+     desde dentro del juego, sin escribirnos. Está en
+     <em>Ajustes ▸ Borrar mis datos</em>.</p>
+</section>
+
+<section id="responsable">
+  <h2>Quién responde por tus datos</h2>
+  <table>
+    <tr><th>Responsable del tratamiento</th><td>Edwin Fernando Arias Arrieta</td></tr>
+    <tr><th>Domicilio</th><td>Calle 91 #22A-93 Int. 301, Medellín, Antioquia, Colombia</td></tr>
+    <tr><th>Correo electrónico</th><td><a href="mailto:gerencia@ferwinstudio.com">gerencia@ferwinstudio.com</a></td></tr>
+    <tr><th>Teléfono</th><td>+57 324 263 9156</td></tr>
+  </table>
+  <p>Esta política se expide en cumplimiento de la Ley 1581 de 2012, el Decreto
+     1074 de 2015 y las demás normas colombianas sobre protección de datos
+     personales. El responsable es una persona natural que desarrolla y publica
+     el juego a título individual.</p>
+  <p class="note">Por tratarse de una persona natural, no procede el registro de
+     bases de datos en el RNBD, conforme al Decreto 090 de 2018.</p>
+</section>
+
+<section>
+  <h2>En qué nos basamos para tratarlos</h2>
+  <p>En tu autorización. La das de dos maneras, según el dato:</p>
+  <ul>
+    <li><strong>Anuncios y analítica.</strong> Si estás en una región donde la ley
+        lo exige, el juego muestra una pantalla de consentimiento antes de
+        recoger nada. Fuera de esas regiones, usar el juego constituye la
+        autorización, y puedes retirarla como se explica más abajo.</li>
+    <li><strong>Inicio de sesión y guardado en la nube.</strong> Si en tu
+        teléfono tienes una sesión de Google Play Juegos con inicio automático,
+        el juego te conecta al abrirlo, sin mostrarte ninguna ventana, y guarda
+        tu progreso en la nube. Si no la tienes, solo ocurre si pulsas
+        <em>Iniciar sesión</em> en Ajustes. Es opcional y el juego funciona
+        completo sin ello: puedes desactivar el inicio automático en la app de
+        Play Juegos y borrar lo guardado desde <em>Ajustes ▸ Borrar mis
+        datos</em>.</li>
+  </ul>
+  <p>Las compras se tratan además para cumplir la obligación de entregar lo
+     comprado y de atender reclamos por ello.</p>
+</section>
+
+<section>
+  <h2>Qué recogemos y para qué</h2>
+
+  <h3>Progreso del juego</h3>
+  <p>Niveles superados, estrellas, monedas y gemas, potenciadores, aspectos y
+     compras. Se guarda en tu dispositivo siempre. Solo se sube a nuestros
+     servidores mientras tengas una sesión iniciada, sea la automática de Play
+     Juegos o la que inicias desde Ajustes.</p>
+
+  <h3>Identificador de cuenta (solo con sesión iniciada)</h3>
+  <p>Al iniciar sesión guardamos un identificador de tu cuenta y, si tu perfil
+     de Google Play Juegos lo facilita, tu nombre visible. Sirven para
+     reconocer tu partida en otro teléfono. No los usamos para nada más y no
+     los cedemos a terceros; quedan alojados en Firebase, que actúa como
+     encargado del tratamiento por nuestra cuenta.</p>
+
+  <h3>Datos de uso</h3>
+  <p>Qué nivel empiezas, si lo superas, con cuántas estrellas, qué compras en
+     la tienda del juego, qué promociones ves o tocas y qué anuncios ves. No
+     llevan tu nombre. Nos sirven para equilibrar la dificultad, para saber si
+     una promoción le interesa a alguien y para medir el rendimiento de los
+     anuncios.</p>
+
+  <h3>Contenido descargado (desde la versión 1.1.0)</h3>
+  <p>El juego descarga ofertas de la tienda, promociones, eventos de temporada,
+     textos e imágenes nuevos desde un servidor de almacenamiento de Google
+     Cloud (<code>storage.googleapis.com</code>), para que lleguen sin
+     actualizar la app. Es una descarga de archivos iguales para todos los
+     jugadores: la petición no lleva ningún identificador tuyo, de tu
+     dispositivo ni de tu progreso. Como en cualquier conexión a internet, el
+     servidor recibe tu dirección IP para poder responder; no la usamos ni
+     guardamos registros de esas descargas.</p>
+  <p>Qué promociones te corresponden lo decide tu propio teléfono a partir de
+     tu progreso (cuántos niveles llevas y si has hecho alguna compra). Esa
+     decisión no sale del dispositivo.</p>
+
+  <h3>Anuncios</h3>
+  <p>Google AdMob recibe el identificador de publicidad de tu dispositivo,
+     información del aparato y tu ubicación aproximada (deducida de tu
+     dirección IP, no del GPS). Nunca pedimos permiso de ubicación precisa.</p>
+  <p>Cuando el juego pide un anuncio, AdMob también lo ofrece en subasta a
+     AppLovin y a Unity Ads. Ellos reciben esos mismos datos para pujar y, si
+     ganan, para mostrar el anuncio. Respetan la misma decisión que tomes en la
+     pantalla de consentimiento.</p>
+
+  <h3>Compras</h3>
+  <p>Las pagas a través de Google Play. Nosotros recibimos qué compraste;
+     <strong>nunca</strong> vemos tu tarjeta ni tus datos de pago.</p>
+
+  <h3>Notificaciones (solo si las permites)</h3>
+  <p>El juego te pregunta si quieres recordatorios: que tu racha está en riesgo,
+     que hay un desafío diario nuevo, que tu pase tiene un regalo o, tras unos
+     días sin jugar, que tu próximo nivel te espera. Los recordatorios los
+     programa tu propio teléfono a partir de tu progreso; no salen de él.</p>
+  <p>Si aceptas, Firebase Cloud Messaging crea además un identificador de
+     registro de tu dispositivo (token) para poder enviarte avisos generales del
+     juego, como un evento nuevo o una actualización. Ese token no lleva tu
+     nombre, no se crea antes de que aceptes y solo sirve para entregar esos
+     avisos. Puedes desactivar las notificaciones cuando quieras en los ajustes
+     de Android, sin perder tu progreso.</p>
+</section>
+
+<section>
+  <h2>Tu consentimiento, y cómo retirarlo</h2>
+  <p>Si estás en el Espacio Económico Europeo, el Reino Unido o Suiza, al abrir
+     el juego por primera vez verás una pantalla donde eliges si aceptas los
+     anuncios personalizados.</p>
+  <p>Esa decisión también gobierna la analítica. El juego arranca con la
+     analítica <strong>apagada</strong> y no envía ningún dato de uso mientras la
+     pregunta está en pantalla; si la rechazas, sigue apagada y solo verás
+     anuncios no personalizados.</p>
+  <p>Puedes cambiar de opinión en cualquier momento, sin perder tu progreso:</p>
+  <ul>
+    <li><strong>Dentro del juego:</strong> <em>Ajustes ▸ Privacidad ▸ Cambiar</em>
+        reabre esa misma pantalla. La fila aparece donde hay un formulario que
+        reabrir. El cambio surte efecto de inmediato, sin reiniciar.</li>
+    <li><strong>Desde el sistema:</strong> restableciendo o borrando el
+        identificador de publicidad en los ajustes de tu teléfono.</li>
+    <li><strong>Escribiéndonos:</strong> a la dirección de la sección anterior.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Con quién se comparten</h2>
+  <p>No vendemos tus datos. Los tratan por nuestra cuenta, como encargados,
+     estos servicios:</p>
+  <table>
+    <tr><th>Servicio</th><th>Para qué</th><th>Política</th></tr>
+    <tr><td>Google AdMob</td><td>Mostrar anuncios y medir su rendimiento</td>
+        <td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+    <tr><td>AppLovin</td><td>Pujar por los anuncios a través de AdMob y mostrarlos</td>
+        <td><a href="https://legal.applovin.com/privacy/">legal.applovin.com/privacy</a></td></tr>
+    <tr><td>Unity Ads (Unity Technologies)</td><td>Pujar por los anuncios a través de AdMob y mostrarlos</td>
+        <td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></td></tr>
+    <tr><td>Firebase (Google)</td><td>Analítica, inicio de sesión, guardado en la nube, configuración remota (precios y ofertas de la tienda; usa el ID de instalación de Firebase) y notificaciones, si las permites (Firebase Cloud Messaging; usa un token de registro del dispositivo)</td>
+        <td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+    <tr><td>Google Cloud Storage (Google)</td><td>Entregar el contenido descargable del juego: ofertas, promociones, eventos, textos e imágenes (desde la versión 1.1.0; recibe solo la dirección IP de la conexión)</td>
+        <td><a href="https://cloud.google.com/terms/cloud-privacy-notice">cloud.google.com/terms/cloud-privacy-notice</a></td></tr>
+    <tr><td>GameAnalytics</td><td>Estadísticas de juego</td>
+        <td><a href="https://gameanalytics.com/privacy">gameanalytics.com/privacy</a></td></tr>
+    <tr><td>Google Play</td><td>Compras e inicio de sesión con Play Juegos</td>
+        <td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+  </table>
+  <h3>Transferencias internacionales</h3>
+  <p>Estos proveedores almacenan y procesan los datos en servidores fuera de
+     Colombia, principalmente en Estados Unidos y en la Unión Europea. Al
+     autorizar este tratamiento autorizas esa transferencia. Los proveedores
+     están vinculados por sus propios compromisos contractuales de protección
+     de datos, que puedes consultar en los enlaces de la tabla.</p>
+</section>
+
+<section>
+  <h2>Cuánto tiempo se conservan</h2>
+  <p>El progreso en la nube se conserva mientras tengas la cuenta, y desaparece
+     cuando la borras. Los datos de uso se conservan como máximo 14 meses en
+     Firebase, y en GameAnalytics según los plazos de su propia política. Si
+     desinstalas el juego, lo guardado en tu dispositivo desaparece con él.</p>
+</section>
+
+<section>
+  <h2>Medidas de seguridad</h2>
+  <p>Todo lo que sale del dispositivo viaja cifrado por HTTPS. El progreso en la
+     nube queda bajo reglas de acceso que permiten leer y escribir únicamente el
+     documento de la cuenta que inició sesión, de modo que una cuenta no puede
+     alcanzar la partida de otra. No guardamos contraseñas: la autenticación la
+     realiza el proveedor de identidad, no nosotros. El acceso administrativo al
+     proyecto está limitado al responsable y protegido con verificación en dos
+     pasos.</p>
+</section>
+
+<section id="derechos">
+  <h2>Tus derechos</h2>
+  <p>Como titular de los datos, el artículo 8 de la Ley 1581 de 2012 te
+     reconoce el derecho a:</p>
+  <ul>
+    <li>Conocer, actualizar y rectificar tus datos.</li>
+    <li>Solicitar prueba de la autorización que diste.</li>
+    <li>Ser informado sobre el uso que se les ha dado.</li>
+    <li>Presentar quejas ante la Superintendencia de Industria y Comercio por
+        infracciones a la ley.</li>
+    <li>Revocar la autorización y solicitar la supresión de los datos, cuando no
+        exista un deber legal o contractual que lo impida.</li>
+    <li>Acceder gratuitamente a tus datos.</li>
+  </ul>
+
+  <h3>Cómo ejercerlos</h3>
+  <p>Escríbenos a
+     <a href="mailto:gerencia@ferwinstudio.com">gerencia@ferwinstudio.com</a>
+     indicando qué pides. Para las consultas respondemos en un plazo máximo de
+     <strong>diez (10) días hábiles</strong>, prorrogable por cinco (5) días
+     hábiles más si no fuera posible atenderla en ese término, avisándote del
+     motivo. Para los reclamos el plazo es de <strong>quince (15) días
+     hábiles</strong>, prorrogable por ocho (8) días hábiles más en las mismas
+     condiciones.</p>
+  <p>Si consideras que no te atendimos bien, puedes acudir a la
+     <a href="https://www.sic.gov.co/">Superintendencia de Industria y
+     Comercio</a>. La ley exige haber agotado antes el trámite de consulta o
+     reclamo ante nosotros.</p>
+</section>
+
+<section id="eliminar">
+  <h2>Cómo borrar tus datos y tu cuenta</h2>
+  <p><strong>Desde el juego, sin escribirnos.</strong> Abre
+     <em>Ajustes ▸ Borrar mis datos</em> y confirma tocando una segunda vez. Eso
+     borra, en este orden:</p>
+  <ol>
+    <li>el documento con tu progreso guardado en la nube;</li>
+    <li>la cuenta de autenticación creada al iniciar sesión;</li>
+    <li>la partida guardada en el dispositivo.</li>
+  </ol>
+  <p>Si no has iniciado sesión no hay cuenta ni copia en la nube, y la opción
+     borra solo lo del dispositivo. La acción no se puede deshacer.</p>
+  <p><strong>Por correo.</strong> Si perdiste el acceso al dispositivo o
+     prefieres pedirlo, escribe a
+     <a href="mailto:gerencia@ferwinstudio.com">gerencia@ferwinstudio.com</a> desde la
+     dirección con la que iniciaste sesión, o indicando tu nombre visible de
+     Play Juegos, y lo borramos dentro de los plazos de la sección anterior.</p>
+  <p class="note">Los datos de uso y de publicidad ya enviados a los servicios
+     de la tabla no están asociados a tu nombre y se eliminan al cumplirse los
+     plazos de conservación indicados arriba. Los registros de compras los
+     conserva Google Play y se rigen por sus propias políticas y por las
+     obligaciones tributarias aplicables.</p>
+</section>
+
+<section>
+  <h2>Menores de edad</h2>
+  <p>El juego no está dirigido a menores de 13 años y no recogemos sus datos a
+     sabiendas. Conforme al artículo 7 de la Ley 1581 de 2012, el tratamiento de
+     datos de niños, niñas y adolescentes está prohibido salvo que se trate de
+     datos de naturaleza pública y respete su interés superior y sus derechos
+     fundamentales. Si eres madre, padre o representante legal y crees que un
+     menor a tu cargo nos facilitó datos, escríbenos y los suprimiremos.</p>
+</section>
+
+<section>
+  <h2>Cambios a esta política</h2>
+  <p>Si la cambiamos, publicaremos la versión nueva en esta misma dirección con
+     su fecha de entrada en vigencia. Cuando el cambio afecte la finalidad del
+     tratamiento o implique tratar datos nuevos, te lo comunicaremos dentro del
+     juego y, donde la ley lo exija, te pediremos otra vez tu autorización.</p>
+  <p class="note">Versión 6, vigente desde el 14 de noviembre de 2026. Sustituye a
+     la versión 5. Cambios: desde la versión 1.1.0 el juego descarga contenido
+     nuevo (ofertas, promociones, eventos, textos e imágenes) desde Google Cloud
+     Storage, sin enviar ningún identificador; la analítica registra además qué
+     promociones ves o tocas, con el mismo consentimiento que el resto. No se
+     tratan datos nuevos tuyos.</p>
+  <p class="note">Versión 5, del 2 de noviembre de 2026: AppLovin y Unity Ads
+     pujan por los anuncios a través de AdMob y reciben los datos de anuncios
+     descritos arriba, con la misma decisión de consentimiento.</p>
+  <p class="note">Versión 4: notificaciones opcionales.
+     Si las permites, el juego programa recordatorios en tu teléfono y Firebase
+     Cloud Messaging guarda un token de registro de tu dispositivo para enviarte
+     avisos generales. Nada de esto ocurre si no las permites. Además, la tabla
+     de terceros detalla que Firebase también descarga los precios y ofertas de
+     la tienda usando el ID de instalación de Firebase.</p>
+</section>
+
+<section>
+  <h2>Contacto</h2>
+  <p>Escríbenos a <a href="mailto:gerencia@ferwinstudio.com">gerencia@ferwinstudio.com</a>.</p>
+</section>
+</div>
+
+<!-- ============================ ENGLISH ============================ -->
+<div id="en" hidden>
+<header>
+  <h1>Privacy Policy</h1>
+  <p class="sub">BlockTrail · Version 6 · In force from 14 November 2026</p>
+</header>
+
+<section>
+  <h2>In short</h2>
+  <p>BlockTrail is a puzzle game. We do not ask for your name, your email or
+     your phone number, and there is no sign-up to play. You can play all of it
+     without creating an account.</p>
+  <p>We collect two things: how the game is played, so we know which levels are
+     too hard, and what the ads need. If you choose to sign in, we store your
+     progress so you have it on another device.</p>
+  <p>You can delete everything — on the device, in the cloud, and the account
+     itself — from inside the game, without writing to us. It is under
+     <em>Settings ▸ Erase my data</em>.</p>
+</section>
+
+<section id="controller">
+  <h2>Who is responsible for your data</h2>
+  <table>
+    <tr><th>Data controller</th><td>Edwin Fernando Arias Arrieta</td></tr>
+    <tr><th>Address</th><td>Calle 91 #22A-93 Int. 301, Medellín, Antioquia, Colombia</td></tr>
+    <tr><th>Email</th><td><a href="mailto:gerencia@ferwinstudio.com">gerencia@ferwinstudio.com</a></td></tr>
+    <tr><th>Phone</th><td>+57 324 263 9156</td></tr>
+  </table>
+  <p>This policy is issued under Colombia's Law 1581 of 2012, Decree 1074 of
+     2015 and the other Colombian data protection rules. The controller is a
+     natural person who develops and publishes the game individually.</p>
+</section>
+
+<section>
+  <h2>What we rely on to process it</h2>
+  <p>Your authorisation. You give it in one of two ways, depending on the data:</p>
+  <ul>
+    <li><strong>Ads and analytics.</strong> Where the law requires it, the game
+        shows a consent screen before collecting anything. Elsewhere, playing
+        the game is the authorisation, and you can withdraw it as described
+        below.</li>
+    <li><strong>Sign-in and cloud save.</strong> If your phone has a Google
+        Play Games account with automatic sign-in, the game connects you when it
+        opens, without showing any window, and saves your progress in the
+        cloud. Otherwise it only happens if you press <em>Sign in</em> in
+        Settings. It is optional and the game is complete without it: you can
+        turn off automatic sign-in in the Play Games app and delete what was
+        saved from <em>Settings ▸ Erase my data</em>.</li>
+  </ul>
+  <p>Purchases are also processed to meet our obligation to deliver what was
+     bought and to handle complaints about it.</p>
+</section>
+
+<section>
+  <h2>What we collect, and why</h2>
+
+  <h3>Game progress</h3>
+  <p>Levels cleared, stars, coins and gems, boosters, cosmetics and purchases.
+     Always stored on your device. Uploaded to our servers only while you are
+     signed in, whether automatically through Play Games or from Settings.</p>
+
+  <h3>Account identifier (only while signed in)</h3>
+  <p>Signing in stores an identifier for your account and, where your Google
+     Play Games profile provides one, your display name. They exist so we can
+     recognise your save on another phone. We use them for nothing else and
+     disclose them to no one; they are held in Firebase, which processes them on
+     our behalf.</p>
+
+  <h3>Usage data</h3>
+  <p>Which level you start, whether you clear it, with how many stars, what you
+     buy in the in-game shop, which promotions you see or tap and which ads you
+     watch. None of it carries your name. We use it to balance difficulty, to
+     learn whether a promotion interests anyone and to measure how the ads
+     perform.</p>
+
+  <h3>Downloaded content (from version 1.1.0)</h3>
+  <p>The game downloads new shop offers, promotions, seasonal events, texts and
+     images from a Google Cloud storage server
+     (<code>storage.googleapis.com</code>), so they arrive without updating the
+     app. These are the same files for every player: the request carries no
+     identifier for you, your device or your progress. As with any internet
+     connection, the server receives your IP address in order to reply; we do
+     not use it and keep no logs of these downloads.</p>
+  <p>Which promotions apply to you is decided by your own phone from your
+     progress (how many levels you have cleared and whether you have bought
+     anything). That decision does not leave the device.</p>
+
+  <h3>Advertising</h3>
+  <p>Google AdMob receives your device's advertising identifier, device
+     information and your approximate location (inferred from your IP address,
+     not from GPS). We never ask for precise location permission.</p>
+  <p>When the game asks for an ad, AdMob also offers it at auction to AppLovin
+     and Unity Ads. They receive the same data in order to bid and, if they win,
+     to show the ad. They follow the same choice you make on the consent
+     screen.</p>
+
+  <h3>Purchases</h3>
+  <p>Paid through Google Play. We learn what you bought; we <strong>never</strong>
+     see your card or payment details.</p>
+
+  <h3>Notifications (only if you allow them)</h3>
+  <p>The game asks whether you want reminders: that your streak is at risk, that
+     a new daily challenge is out, that your pass has a gift or, after a few
+     days away, that your next level is waiting. These reminders are scheduled
+     by your own phone from your progress; they never leave it.</p>
+  <p>If you agree, Firebase Cloud Messaging also creates a registration
+     identifier (token) for your device so we can send general game notices,
+     such as a new event or an update. The token carries no name, is not
+     created before you agree, and is used only to deliver those notices. You
+     can turn notifications off at any time in Android's settings without
+     losing your progress.</p>
+</section>
+
+<section>
+  <h2>Your consent, and how to withdraw it</h2>
+  <p>If you are in the European Economic Area, the United Kingdom or
+     Switzerland, the first time you open the game you will see a screen asking
+     whether you accept personalised ads.</p>
+  <p>That choice also governs analytics. The game starts with analytics
+     <strong>off</strong> and sends no usage data while the question is on
+     screen; if you decline, it stays off and you will only see
+     non-personalised ads.</p>
+  <p>You can change your mind at any time, without losing your progress:</p>
+  <ul>
+    <li><strong>In the game:</strong> <em>Settings ▸ Privacy ▸ Change</em>
+        reopens that same screen. The row appears wherever there is a form to
+        reopen. The change takes effect at once, with no restart.</li>
+    <li><strong>From the system:</strong> by resetting or deleting your
+        advertising identifier in your phone's settings.</li>
+    <li><strong>By writing to us:</strong> at the address in the section above.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Who we share with</h2>
+  <p>We do not sell your data. These services process it on our behalf:</p>
+  <table>
+    <tr><th>Service</th><th>Purpose</th><th>Policy</th></tr>
+    <tr><td>Google AdMob</td><td>Serving ads and measuring their performance</td>
+        <td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+    <tr><td>AppLovin</td><td>Bidding for ads through AdMob and showing them</td>
+        <td><a href="https://legal.applovin.com/privacy/">legal.applovin.com/privacy</a></td></tr>
+    <tr><td>Unity Ads (Unity Technologies)</td><td>Bidding for ads through AdMob and showing them</td>
+        <td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></td></tr>
+    <tr><td>Firebase (Google)</td><td>Analytics, sign-in, cloud save, remote configuration (shop prices and offers; uses the Firebase installation ID) and notifications, if you allow them (Firebase Cloud Messaging; uses a device registration token)</td>
+        <td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+    <tr><td>Google Cloud Storage (Google)</td><td>Delivering the game's downloadable content: offers, promotions, events, texts and images (from version 1.1.0; receives only the connection's IP address)</td>
+        <td><a href="https://cloud.google.com/terms/cloud-privacy-notice">cloud.google.com/terms/cloud-privacy-notice</a></td></tr>
+    <tr><td>GameAnalytics</td><td>Gameplay statistics</td>
+        <td><a href="https://gameanalytics.com/privacy">gameanalytics.com/privacy</a></td></tr>
+    <tr><td>Google Play</td><td>Purchases and Play Games sign-in</td>
+        <td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+  </table>
+  <h3>International transfers</h3>
+  <p>These providers store and process the data on servers outside Colombia,
+     mainly in the United States and the European Union. Authorising this
+     processing authorises that transfer. The providers are bound by their own
+     contractual data protection commitments, linked in the table above.</p>
+</section>
+
+<section>
+  <h2>How long we keep it</h2>
+  <p>Cloud progress is kept for as long as you have the account, and goes when
+     you delete it. Usage data is kept for at most 14 months in Firebase, and in
+     GameAnalytics for the periods set out in their own policy. If you uninstall
+     the game, what is stored on your device goes with it.</p>
+</section>
+
+<section>
+  <h2>Security</h2>
+  <p>Everything that leaves the device travels encrypted over HTTPS. Cloud
+     progress sits behind access rules that allow reading and writing only the
+     document belonging to the signed-in account, so one account cannot reach
+     another's save. We store no passwords: authentication is performed by the
+     identity provider, not by us. Administrative access to the project is
+     limited to the controller and protected with two-step verification.</p>
+</section>
+
+<section id="rights">
+  <h2>Your rights</h2>
+  <p>As the data subject, article 8 of Law 1581 of 2012 gives you the right to:</p>
+  <ul>
+    <li>Know, update and correct your data.</li>
+    <li>Request proof of the authorisation you gave.</li>
+    <li>Be told how your data has been used.</li>
+    <li>Complain to the Superintendence of Industry and Commerce about breaches
+        of the law.</li>
+    <li>Revoke your authorisation and ask for your data to be deleted, where no
+        legal or contractual duty prevents it.</li>
+    <li>Access your data free of charge.</li>
+  </ul>
+
+  <h3>How to exercise them</h3>
+  <p>Write to
+     <a href="mailto:gerencia@ferwinstudio.com">gerencia@ferwinstudio.com</a> saying
+     what you are asking for. Enquiries are answered within
+     <strong>ten (10) business days</strong>, extendable by five (5) more
+     business days if we cannot answer within that time, telling you why.
+     Complaints are answered within <strong>fifteen (15) business days</strong>,
+     extendable by eight (8) more on the same terms.</p>
+  <p>If you believe we handled it badly, you may go to the
+     <a href="https://www.sic.gov.co/">Superintendence of Industry and
+     Commerce</a>. The law requires you to have come to us first.</p>
+</section>
+
+<section id="delete">
+  <h2>How to delete your data and your account</h2>
+  <p><strong>From the game, without writing to us.</strong> Open
+     <em>Settings ▸ Erase my data</em> and confirm with a second tap. That
+     deletes, in this order:</p>
+  <ol>
+    <li>the document holding your progress in the cloud;</li>
+    <li>the authentication account created when you signed in;</li>
+    <li>the save on the device.</li>
+  </ol>
+  <p>If you never signed in there is no account and no cloud copy, and the
+     option deletes only what is on the device. It cannot be undone.</p>
+  <p><strong>By email.</strong> If you have lost access to the device, or would
+     rather ask, write to
+     <a href="mailto:gerencia@ferwinstudio.com">gerencia@ferwinstudio.com</a> from the
+     address you signed in with, or quoting your Play Games display name, and we
+     will delete it within the periods set out above.</p>
+  <p class="note">Usage and advertising data already sent to the services in the
+     table is not tied to your name and is removed when the retention periods
+     above expire. Purchase records are held by Google Play and are governed by
+     its own policies and by applicable tax obligations.</p>
+</section>
+
+<section>
+  <h2>Children</h2>
+  <p>The game is not directed at children under 13 and we do not knowingly
+     collect their data. Under article 7 of Law 1581 of 2012, processing the
+     data of children and adolescents is prohibited except where the data is
+     public in nature and the processing respects their best interests and
+     fundamental rights. If you are a parent or legal guardian and believe a
+     child in your care gave us data, write to us and we will delete it.</p>
+</section>
+
+<section>
+  <h2>Changes to this policy</h2>
+  <p>If we change it, we will publish the new version at this same address with
+     the date it takes effect. Where a change affects the purpose of the
+     processing or means processing new data, we will say so inside the game and,
+     where the law requires it, ask for your authorisation again.</p>
+  <p class="note">Version 6, in force from 14 November 2026. It replaces version
+     5. Changes: from version 1.1.0 the game downloads new content (offers,
+     promotions, events, texts and images) from Google Cloud Storage, without
+     sending any identifier; analytics also records which promotions you see or
+     tap, under the same consent as the rest. No new data about you is
+     processed.</p>
+  <p class="note">Version 5, of 2 November 2026: AppLovin and Unity Ads bid for
+     ads through AdMob and receive the advertising data described above, under
+     the same consent choice.</p>
+  <p class="note">Version 4: optional notifications. If you allow them, the
+     game schedules reminders on your phone and Firebase Cloud Messaging keeps a
+     registration token for your device to send general notices. None of this
+     happens unless you allow them. The third-party table also now states that
+     Firebase downloads shop prices and offers using the Firebase installation
+     ID.</p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>Write to <a href="mailto:gerencia@ferwinstudio.com">gerencia@ferwinstudio.com</a>.</p>
+</section>
+</div>
+
+<footer>BlockTrail</footer>
+</main>
+
+<script>
+  function show(lang) {
+    document.getElementById('es').hidden = lang !== 'es';
+    document.getElementById('en').hidden = lang !== 'en';
+    try { localStorage.setItem('bq.privacy.lang', lang); } catch (e) {}
+  }
+
+  // Follow the reader's browser on a first visit, remember their choice after.
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('bq.privacy.lang'); } catch (e) {}
+    var path = location.pathname;
+    var lang = /\/privacy\/?$/.test(path) ? 'en'
+             : /\/privacidad\/?$/.test(path) ? 'es'
+             : saved || ((navigator.language || 'es').slice(0, 2) === 'es' ? 'es' : 'en');
+    show(lang);
+
+    // A link to #delete or #eliminar must land on a visible section, whichever
+    // language the reader's browser picked: Play's reviewer follows the English
+    // anchor, the player follows the Spanish one, and the hidden half would
+    // otherwise scroll to nothing.
+    var hash = (location.hash || '').slice(1);
+    if (hash === 'delete' || hash === 'rights' || hash === 'controller') show('en');
+    if (hash === 'eliminar' || hash === 'derechos' || hash === 'responsable') show('es');
+    if (hash) {
+      var target = document.getElementById(hash);
+      if (target) target.scrollIntoView();
+    }
+  })();
+</script>
+</body>
+</html>

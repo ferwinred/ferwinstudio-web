@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferwin Studio — juegos móviles</title>
+<meta name="description" content="Ferwin Studio es un estudio independiente de Colombia. Creamos BlockTrail, un juego de bloques sin internet con mundos, jefes, modo clásico y desafío diario.">
+<link rel="icon" href="/favicon.png">
+<link rel="canonical" href="https://ferwinstudio.com/">
+<meta property="og:title" content="Ferwin Studio">
+<meta property="og:description" content="Estudio independiente de juegos móviles. Creadores de BlockTrail.">
+<meta property="og:image" content="https://ferwinstudio.com/assets/feature.webp">
+<meta property="og:url" content="https://ferwinstudio.com/">
+<style>
+  :root {
+    --bg: #f3faee; --card: #ffffff; --ink: #1f3d2b; --muted: #5d7a68;
+    --brand: #2f6b43; --brand-deep: #1d4a2d; --accent: #f4b400; --line: #dceadf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #10180f; --card: #18231a; --ink: #e8f3e9; --muted: #9cb3a3;
+            --brand: #7fc394; --brand-deep: #0c1a10; --line: #2a3a2d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--brand); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+  nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
+  .brand { font-weight: 800; font-size: 1.15rem; letter-spacing: .02em; color: var(--ink); text-decoration: none; }
+  .brand span { color: var(--brand); }
+  .lang { display: flex; gap: 6px; }
+  .lang button { font: inherit; font-size: .85rem; background: none; color: var(--brand);
+                 border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; cursor: pointer; }
+  .lang button[aria-pressed="true"] { background: var(--brand); color: #fff; border-color: var(--brand); }
+
+  .hero { padding: 40px 0 56px; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.1; margin: 0 0 14px; }
+  .hero p { color: var(--muted); font-size: 1.15rem; max-width: 640px; margin: 0; }
+
+  .game { background: linear-gradient(160deg, #2f6b43, #1d4a2d); color: #fff; border-radius: 24px;
+          padding: 36px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 32px; align-items: center; }
+  .game h2 { margin: 0 0 6px; font-size: 2rem; }
+  .game .tag { color: #bfe6c9; margin: 0 0 18px; }
+  .game ul { padding-left: 20px; margin: 0 0 24px; }
+  .game li { margin-bottom: 8px; }
+  .game .icon { width: 72px; height: 72px; border-radius: 18px; margin-bottom: 14px;
+                box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+  .cta { display: inline-block; background: var(--accent); color: #1d2b14; font-weight: 700;
+         text-decoration: none; padding: 12px 22px; border-radius: 999px; }
+  .cta:hover { filter: brightness(1.05); }
+  .small-links { margin-top: 14px; font-size: .92rem; }
+  .small-links a { color: #d9f0df; }
+  .shots { display: flex; gap: 12px; justify-content: center; }
+  .shots img { width: 31%; max-width: 180px; border-radius: 16px; box-shadow: 0 10px 24px rgba(0,0,0,.3); }
+  .shots img:nth-child(2) { transform: translateY(-14px); }
+
+  section.block { padding: 56px 0 0; }
+  section.block h2 { font-size: 1.6rem; margin: 0 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+  .card h3 { margin: 0 0 6px; font-size: 1.05rem; color: var(--brand); }
+  .card p { margin: 0; color: var(--muted); font-size: .97rem; }
+
+  footer { margin: 72px 0 0; padding: 28px 0 40px; border-top: 1px solid var(--line);
+           color: var(--muted); font-size: .92rem; }
+  footer .row { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+
+  @media (max-width: 760px) {
+    .game { grid-template-columns: 1fr; padding: 26px; }
+    .grid { grid-template-columns: 1fr; }
+  }
+  [data-lang="en"] .es, [data-lang="es"] .en { display: none; }
+</style>
+</head>
+<body data-lang="es">
+<div class="wrap">
+  <nav>
+    <a class="brand" href="/">Ferwin <span>Studio</span></a>
+    <div class="lang">
+      <button type="button" data-set="es" aria-pressed="true">ES</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1 class="es">Juegos para el móvil, hechos con cuidado.</h1>
+    <h1 class="en">Mobile games, made with care.</h1>
+    <p class="es">Ferwin Studio es un estudio independiente de Colombia. Hacemos juegos que se pueden jugar sin internet y sin cuenta. Lo que se vende es el atajo, nunca el contenido.</p>
+    <p class="en">Ferwin Studio is an independent studio from Colombia. We make games you can play offline and without an account. What we sell are shortcuts, never content.</p>
+  </header>
+
+  <article class="game" id="blocktrail">
+    <div>
+      <img class="icon" src="/assets/icon_256.png" alt="Ícono de BlockTrail" width="72" height="72">
+      <h2>BlockTrail</h2>
+      <p class="tag es">Juego de bloques con mundos y jefes</p>
+      <p class="tag en">A block puzzle with worlds and bosses</p>
+      <ul class="es">
+        <li>Mundos con niveles hechos a mano y un jefe al final de cada uno.</li>
+        <li>Modo clásico sin fin para batir tu récord.</li>
+        <li>Un desafío distinto cada día, con cinco modos que rotan.</li>
+        <li>Funciona entero sin internet y sin registrarte.</li>
+        <li>Piezas justas: ni los anuncios ni las compras cambian las piezas que te tocan.</li>
+      </ul>
+      <ul class="en">
+        <li>Worlds of handmade levels, with a boss at the end of each one.</li>
+        <li>Endless classic mode to beat your best score.</li>
+        <li>A different challenge every day, rotating through five modes.</li>
+        <li>Fully playable offline, no sign-up needed.</li>
+        <li>Fair pieces: ads and purchases never change the pieces you get.</li>
+      </ul>
+      <a class="cta es" href="https://play.google.com/store/apps/details?id=com.ferwin.blockquest&amp;hl=es_419">Descárgalo en Google Play</a>
+      <a class="cta en" href="https://play.google.com/store/apps/details?id=com.ferwin.blockquest&amp;hl=en">Get it on Google Play</a>
+      <p class="small-links">
+        <a class="es" href="/blocktrail/privacidad/">Política de privacidad</a>
+        <a class="en" href="/blocktrail/privacy/">Privacy policy</a>
+      </p>
+    </div>
+    <div class="shots">
+      <img src="/assets/shot_map.webp" alt="Mapa de mundos de BlockTrail" loading="lazy" width="540" height="960">
+      <img src="/assets/shot_play_late.webp" alt="Tablero de BlockTrail durante una partida" loading="lazy" width="540" height="960">
+      <img src="/assets/shot_worlds.webp" alt="Selector de mundos de BlockTrail" loading="lazy" width="540" height="960">
+    </div>
+  </article>
+
+  <section class="block">
+    <h2 class="es">Cómo hacemos juegos</h2>
+    <h2 class="en">How we make games</h2>
+    <div class="grid">
+      <div class="card">
+        <h3 class="es">Sin internet</h3><h3 class="en">Offline first</h3>
+        <p class="es">Todo el juego funciona sin conexión. Iniciar sesión es opcional y solo sirve para llevar tu progreso a otro teléfono.</p>
+        <p class="en">The whole game works without a connection. Signing in is optional and only carries your progress to another phone.</p>
+      </div>
+      <div class="card">
+        <h3 class="es">Justo</h3><h3 class="en">Fair</h3>
+        <p class="es">La dificultad se adapta moviendo la meta, nunca las piezas. Todo el contenido se consigue jugando.</p>
+        <p class="en">Difficulty adapts by moving the goal, never the pieces. All content can be earned by playing.</p>
+      </div>
+      <div class="card">
+        <h3 class="es">Tus datos, claros</h3><h3 class="en">Clear about data</h3>
+        <p class="es">Pedimos permiso antes de medir nada y explicamos qué se recoge y por qué en la <a href="/blocktrail/privacidad/">política de privacidad</a>.</p>
+        <p class="en">We ask before measuring anything and explain what is collected and why in the <a href="/blocktrail/privacy/">privacy policy</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="row">
+      <div>© 2026 Ferwin Studio · Colombia</div>
+      <div>
+        <span class="es">Contacto:</span><span class="en">Contact:</span>
+        <a href="mailto:gerencia@ferwinstudio.com">gerencia@ferwinstudio.com</a>
+      </div>
+    </div>
+  </footer>
+</div>
+<script>
+  (function () {
+    var body = document.body;
+    function set(lang) {
+      body.setAttribute('data-lang', lang);
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.lang button').forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.dataset.set === lang));
+      });
+      try { localStorage.setItem('lang', lang); } catch (e) {}
+    }
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    set(saved || ((navigator.language || 'es').slice(0, 2) === 'es' ? 'es' : 'en'));
+    document.querySelectorAll('.lang button').forEach(function (b) {
+      b.addEventListener('click', function () { set(b.dataset.set); });
+    });
+  })();
+</script>
+</body>
+</html>
